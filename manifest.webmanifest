@@ -1,0 +1,13 @@
+{
+  "name": "نور الإسلام",
+  "short_name": "نور الإسلام",
+  "description": "اسلامی تعلیمات، قرآن پاک، نماز، وضو، دعائیں اور احادیث سیکھیں۔",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f7f3",
+  "theme_color": "#075b43"
+}
